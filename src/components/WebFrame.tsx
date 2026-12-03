@@ -2,6 +2,14 @@ import React from 'react';
 import { Platform, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { COLORS, LAYOUT } from '../theme/tokens';
 
+export function useViewportWidth(): number {
+  const { width } = useWindowDimensions();
+  if (Platform.OS === 'web' && width > LAYOUT.webBreakpoint) {
+    return LAYOUT.webMaxWidth;
+  }
+  return width;
+}
+
 export const WebFrame: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const { width, height } = useWindowDimensions();
 
