@@ -1,0 +1,59 @@
+.
+├── 01 - Splash & Onboarding
+│   ├── Onboarding 1.png
+│   ├── Onboarding 2-banner.png
+│   ├── Onboarding 2.png
+│   ├── Onboarding 3-banner.png
+│   ├── Onboarding 3.png
+│   └── Splash Screen.png
+├── 02 - Auth & Verification
+│   ├── Resset Password.png
+│   ├── Sign in_logo01.png
+│   ├── Sign in_logo02.png
+│   ├── Sign in_logo03.png
+│   ├── Sign in.png
+│   ├── Sign up.png
+│   └── Verification.png
+├── 03 - Home & Navigation
+│   ├── Event Details_media01.png
+│   ├── Event Details_media02.png
+│   ├── Event Details.png
+│   ├── Home_media01.png
+│   ├── Home_media02.png
+│   ├── Home_media03.png
+│   ├── Home.png
+│   ├── Map View_media01.png
+│   ├── Map View.png
+│   ├── Menu White_banner01.png
+│   ├── Menu White_logo01.png
+│   └── Menu White.png
+├── 04 - Search & Discovery
+│   ├── Empty Events.png
+│   ├── Filter.png
+│   ├── Search- White Bar_media01.png
+│   ├── Search- White Bar_media02.png
+│   ├── Search- White Bar_media03.png
+│   ├── Search- White Bar_media04.png
+│   ├── Search- White Bar_media05.png
+│   ├── Search- White Bar.png
+│   ├── See All Events_media01.png
+│   └── See All Events.png
+├── 05 - Profiles
+│   ├── My Profile.png
+│   ├── Organizer  Profile- About.png
+│   ├── Organizer  Profile- Event.png
+│   └── Organizer  Profile- Review.png
+├── 06 - Notifications & Social
+│   ├── Empty Notification.png
+│   ├── Invite Friend v1_media01.png
+│   ├── Invite Friend v1_media02.png
+│   ├── Invite Friend v1.png
+│   ├── Notification_media01.png
+│   ├── Notification_media02.png
+│   ├── Notification_media03.png
+│   ├── Notification_media04.png
+│   ├── Notification_media05.png
+│   ├── Notification_media06.png
+│   ├── Notification.png
+│   └── Share.png
+
